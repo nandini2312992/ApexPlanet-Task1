@@ -17,7 +17,7 @@ print("\nColumn Names")
 print(df.columns)
 
 print("\nDataset Information")
-print(df.info())
+df.info()
 
 # -------------------------------
 # Data Quality Assessment
@@ -26,7 +26,7 @@ print("\nMissing Values")
 print(df.isnull().sum())
 
 print("\nDuplicate Records")
-print(df.duplicated().sum())
+df=df.drop_duplicates()
 
 # -------------------------------
 # Data Cleaning
